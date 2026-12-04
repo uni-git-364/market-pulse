@@ -1,5 +1,269 @@
 [
   {
+    "title": "欧州外国為替市場概況・22時 ドル円、もみ合い(トレーダーズ・ウェブ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVFhHSFo4eEEtNnhaQUlnYzdfZ202OFIxNkluT0VqcG5YT2NnTlpxT0lwek5qcWh0U3BSd3ZlUktKbFh4UldqZjRpUDdSX3QyVmcweDlUOEtQa3FVdXlhcG0zR05ZcDBnY0dTREZmWV9GRW5zVXEwc1VZTHhXOUlFTTVoSEYyaFE?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T22:08:18+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "根強いドル買い圧力のなかで、米雇用統計を迎える態勢、ドル円１６１円付近＝ロンドン為替概況 -",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBrSnJaX3RZRlRoWTJFVmJ3eDIzN19jZThUNW5ZTVY0VThxaEVYYVllTGVRVTB0bjVWeWc3RUd4MEhNbnVvWnlyUg?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T21:16:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "ドル円一時１６１．１７レベルと高値を更新＝ロンドン為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBheHdOMWVxWlBIY3NUdmNZdkQ4em9CZ1hzbHR1OEY5Y3lJQ1hBTjNqNmFENDM0QTh0NnFHUGtVY204QUEtdWw1cA?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T20:20:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "欧州為替：ドル・円は上げ渋り、ユーロ・ドルは1年9カ月ぶり安値圏(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeDZsZjY1b3VaRUp2U0lIZld4MF9RX2NKZ2FZM2RYcTZYVV9KQWlLenExV0J1TENlOHhjYTh0VUpnVC1raktZdlVDN0RTbHRwME1pdXBvRVdtS3dkZkZxbUVpc1JhWVhySUxGMVhuMXB5dmFDOXlVRFJreG9iUDhCTkhJZ2YyMDA?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T20:11:58+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "NY為替見通し＝ドル円、米11月雇用統計に要注目 円買い介入の可能性には警戒(トレーダーズ・ウェブ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOa01jYlB3U0JBY3AwelNlcnFTaWdzZDVoRWdNRE1pVU5QWjltY19nd2JONDBpdzc0UW45OENCSnhZMkh5QlBuNEdZUTZzU0hxSnBzMzRZa2w2TWZOZ18xam50djR6NnhWRS10QkgybXZIck9HY3RHeUhtR2ZrNkdqcTNBa3hHS3c?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T19:42:04+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "ドル・円は伸び悩み、ユーロ・ドルは節目付近｜FX・為替ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5IMndyUDNJX281X2ZHNWVXQ21DVkw2b2pDR24yM2tSaHFYNXRhZU15QlQ0S3FQTkh5aGF5Z2tGNFppNWEzNHlpbXNJalpxWm9neHc?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ドル円",
+    "published": "2026-12-04T19:15:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "欧州為替：ドル・円は伸び悩み、ユーロ・ドルは節目付近 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5Pc3IzemEwUmFhNXc1UEdUa0R2bFhPOVdEUGJNVnpwaUs1ODBLMnpTbWV2MUNjcE5UYTJyekQyQWpLZHZBQTdMQ04zbHRpOW9iTWNGbFkyOXBVdVdvRWMtWmk4OWJGRE0?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-04T19:15:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "ドル・円は小じっかり、161円台に再浮上｜FX・為替ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GVTBsbFR2ZmU3ZXNwQ2xDQWk1d2hTdnJ2QUJnQzB3VlozQlBQNGpzeDAwUVNUbWV3Tm12RXNJaF91WnV1X2F2ZGZtLXRzb2Ywc2c?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ドル円",
+    "published": "2026-12-04T18:24:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "ドル円１６１．０５近辺、ユーロドル１．０８０５近辺＝ロンドン為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE91QW9uRXlKVEw4UUlVNGVOa0lPVEF4Q2tTcEdKRWw5QWg2QlhwMU85c0lmaXppMG9vSnFTRmd3M1hkaXotdUdKdw?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T18:03:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は底堅い、夕方に161円付近に戻す(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMDNXQmgzbzdjNzluTVFpN2M3ZjZ0MlhJNU1IQThoZUhjdWFVdm9PbzZpZ2R1Z2ZIOGZBczRaenYwcnAyb2pWazRZUXZGRVEzWnJicHBfNGszckRhMUZockEtNlk0SHlwNE9VSi1nMllad2U4OEJWUm1WdXdNemJzU3JoYjh1MVU?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T17:28:30+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "欧米為替見通し:ドル・円は伸び悩みか、米雇用統計受けドル買いも上値は重い(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNSkhZeUlZbXJXaU1HUjdNQm0tTnVyNHIxcUF6VFJXTzhxMHhwTlFBM01uUjY3QmxReWRURkFKZVZocWNvMXpTazNBT1o2Tk9xdkRIY0tSNHI0eUpBc0g1UlQtOGsxUTB5RUxmOFRmWjlPWmNWT2R3N1hrbl9kcHRMMlNIdzVBMkk?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T17:25:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "ドル円１６０．９０近辺、ユーロドル１．０８０５近辺＝ロンドン為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LdjUwd1RFQXBZdS16enFtLVVSNzFocEVTN3lkMWc5RXU5QzMtQlVnMFhwTU5DcE5CdG43amxubXd2UDJBZjNXNw?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T16:32:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "テクニカルEYE（ドル円）＝レンジ形成か、上値は１６１．４８が最初の関門",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51REZDR2pCYUx2OUUzQ2MtRXBlMmdwLU9sS1F0ZGkxcEZkYXFKbmJPQzYzQmpDaTNSdmZXWlRXaXVBeTkweVYtOQ?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T16:30:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は反落、株安にらみ円買い 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hU2trOGcwcDJnYjhJajNweGlRVFZaZGVSZTNSSE14MDRQQXM4NGdQb3BxQ2dZbzJRdXFMVDdQeEhUd0xHc05qSm0wX1g3bjVTOTZGM0U3aDN3VmJpaFlHaXNIWkFxbEU?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-04T16:15:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "ＮＹ金 時間外取引 ３６７０ドル付近に反落、株安が売り圧力に",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9GTWtodHJYY0g0elJyTzI2bkZEVkYtY25nclFNbEFHT3dDWGNvYjJjSXZqWVY3WHdBamZJcnprZGpSRjhaSHZ4cw?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ゴールド",
+    "published": "2026-12-04T16:11:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は反落、株安にらみ円買い",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB0N05iblBaeENqbWJLVnMxNWJNZDVkRDFFbjBJdjllZTVBVUM5bEtOempjdC05cWtLTkRmeEdEbHFERENiRkJxN2dMRnpRR2daS0E?oc=5",
+    "source": "株探",
+    "instrument": "ドル円",
+    "published": "2026-12-04T16:03:08+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は安値もみ合い、ドル売り後退 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE93WTgyOVk0QjRyb0ljOUhKbzR3V05vZUtWSTR5ekxZYi1VZHlkSHVuRmVtVUNFVWIxUmM2a3JQUXRseTMtRTVSMTlKOV9qazFQWk9uSWhjeFRXVDFuRjNidDNqSlBHSUU?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-04T15:45:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は安値もみ合い、ドル売り後退(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUzZJSEp2dG9EQ0FJeWNtWlZwVVR5eExyUFJ2eVYtODQyQ3ZlNDhYNlloQkJWcHJadTdSN0c0UXlOaVhZRTlQSjkxSDFIRkhpdHpDWkp1QlNrU3UtVjBTVElZZXdWNVNJWlRDODI4ekxSUURuN1A3VThnSVV6WU5zR2l6a3ZHczg?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T15:36:03+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "ドル円は午前にドル高円安も、その後リスク警戒の円買い強まる＝東京為替概況",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB1QURDdTlDUHB3cUpnc3NpNkpCcVhNVjVDZjdubTdzb1VCdmk3MnlyNUFaMVdLYzUyWktVMzVaUm1rTWlSZ1hQUw?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T15:31:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "４日の東京外国為替市場＝ドル・円、１６０円台後半で上値重い、午後はじり安(ウエルスアドバイザー)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOTnI3ajZqMWVyUjg1NGN4TlpiZ3A1VjhCcS1rX2Nrb245RmRJU1VpdzVFbVhuTWdlOEZ3TnFPTElCWDZFdE02NE9PMVgyS3VidVN1UEp1S0xSY2pPT1FwVzVTX09oZHl5MWNJcTFzdGx3Tk1Pd08tZnk0Wlh5eWZyLVRzaER6T3c?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T15:07:29+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は軟化、株安でリスク回避 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1VTJPY0xPNlVIWkFNM1BmcGlYWkxFRzRHVnRRSUw0SFhyVFlmUldvOWhvQzFDMk5pUEZSVzRIUVZuN0pnT2RwMlZDY0sySlBRZ2t0dHNOSnpJcjJuWVBFODgwS3JOMGs?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-04T15:00:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "来週の豪ドル・NZドル為替予想： 「豪・NZ金融政策会合！注目点は？」2026/12/4",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5DZHZodzRudW9abmNTaDFJcGFjeEFmZzNDRmt0NzZFNVZaS0I4Z01oNnlpcUhsSWlmS1ZnR3NrblNUSFpnMENrRlIyNEw4d2NPbWFyZlMyQllXU1ZFUk9rTkRxdw?oc=5",
+    "source": "外為どっとコム",
+    "instrument": "ドル円",
+    "published": "2026-12-04T14:55:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は軟化、株安でリスク回避(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVU1Wk50SEdwa3F5UHU2VzJ4a09NWkxNQ1RGLUV2UWJTNkloOTU2X0ktMm91bVFKMlFaUzdJdUF6STZ0bHg0VzZ2OGFIbzlKWG9JNzEtb3I0aUZRTjFqR08wZ2ktRGh6QXA4R251bDdrVHRpRUhzRERaMWZlbjFnZFZOSWNjLVk?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T14:53:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "金価格、動意づく",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9wM3AzdnRiV29MM2VPdkFyV1lIM3ZBNEljRFFZRDhVa1JuR3h2Xzhrc1Rwc2VrbnNLa1FkOWl2V3ozNzAzSUNNSHY4Z3plNU9QaV9nd0xZanJGcmdOaGhr?oc=5",
+    "source": "三菱マテリアル GOLDPARK",
+    "instrument": "ゴールド",
+    "published": "2026-12-04T14:20:05+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は小動き、米雇用統計にらみ(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcHhyZlRKTU45Qmw1MEhlQVhPMldvYzkzTGlFdUx5UlhhZmYwSngyMTdlY2VYVVVIajY1NEUtYUJZYlpLMUg3ZVBkNDhfeVprQ0VERUVJbV9sSjd5V0hwYWlMN0dENUdTdHZQNlZ5Wi1LbHRwcGQ3dHB1VFFSQnpuN1ZVWWdEaGs?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T14:07:40+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は戻りが鈍い、円買い圧力で",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IcGRZUjhDc3ZaSkZTZGhLSnZ5MkVTRWF5cVRBNmdoY2xTZmZhcDVVb3hlVGcwX3REbWJjTXBmNHhkOEVZdjVoQ1Rwb2FFZS12eGc?oc=5",
+    "source": "株探",
+    "instrument": "ドル円",
+    "published": "2026-12-04T13:46:44+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "欧米為替：デイリー見通し カナダドル・円／雇用情勢にらみ(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQ0NwbFRFOHc4ZXJwSTNXZmE3c2N0VWFpVTNobEJSUFE5NmVVVDZROE9zWGl2QWxFTi1yS01ES1lyR2VRekp1MjVFbFI1Sjlyb1Nnai1tbElDdDVCZ2dNWnlkak5JNF9FLW0tUjBGTkExSHA1R1BIQVJrSV9ZaVFWaHUwb0VyM3M?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T13:40:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "欧米為替：デイリー見通し NZドル・円／NZドル・ドルにらみ(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU1N3dDFZRXlTVFR1d2xRSVJHNUFyLTRYNFBSNXpiRDh6M1BZOE9SbDJta1RrakpLRkVSTXVBVTU4NlRSTWRiUU9BZlNnYzlFN0RzMjdtcHk5QlM3QUhjZHE1Tm41MTUyMVVEZjQyZkV1Y1RCZkdjRXo1ZkRKOWZHR0thRlVyNjQ?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T13:40:20+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "欧米為替：デイリー見通し 豪ドル・円／豪政策を見極め(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQR3N2LUlsdXJjeDBZbV9RQ3NhZDZoN2JfUHRKV0ItZHNPeHppVTdZamc0bFVGTGdUanhPeUN1S0tteGlYSzRHREpOeEtfS2UwZUhSOVB0S3lFLVUwM25TYm5VWU5EbU9KOU9oRmM4cFBhYlA1eTZ2OGVwSHRRS25jSHdwa3MtZU0?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T13:39:54+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "欧米為替：デイリー見通し ドル・円／日米協調介入に警戒(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOd0Y4WnNnQkkzTERvUmxHaGpTWFRzMThzdHQzOEVCbFh4b0piU3ZuT0V2U0htSl9rNHhJNEpsZmRTTmxfMmhkMjc4cmdXVFo5N3hSYkZiRmpnUnFjYkNuSGliRTNpelJfeHB2N3lnTXNHLUpCSV9ySElkeWtuTUJGZWRmbWhwU2s?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T13:36:30+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は底堅い、160円半ばから後半",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uWW5VZU9PR3ZpRkZDZ0tMMEZ2di1vRlpHWVBjZ1FqcnFkUy1wZ1dCXzh5OTVCUmZCZVdVeEg1cXA3ZmxPSzFzMGJ5c0tBelAwdFE?oc=5",
+    "source": "株探",
+    "instrument": "ドル円",
+    "published": "2026-12-04T13:29:52+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は底堅い、160円半ばから後半(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQLUk3MTI0T1NUT2ZkUTktWXE1QzR5YjlWWG90NHhvRC1CczJWS0hSNGF3WmlUaGk0N1J4RzFFQUlWLVNWQlBGd1dqaUNKd2Y4c0Fveml2UFFxdkJCV0pwN0w2dzVLcTRkRDBjSkRGeFZTeWpmTG56TzhMVXVXbzA1REswNW1GUDA?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-04T13:29:52+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "日経平均1000円安、オープンAIが水を差す 韓国急落",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9WNWZldU02NmhGNHRwdTM1UU9XbXNibV8xWGFIbVZtcDBSRDc5TzBtTXB5RGRRWHVSc3dIMVJFcENLT3F6Q1Q5Xw?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T12:38:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
     "title": "ドル・円は伸び悩み、上昇分を削る｜FX・為替ニュース",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EWGNIbTc5dDF5Q1g2VHB3S2RHcG8zZnpTWGRILU9xOU8yclNOYS1wd3NITkRNdm0zanhDRWpiWkRsU1g3MHRvQVRaUThSTDFVTnc?oc=5",
     "source": "ザイFX！",
@@ -14,6 +278,14 @@
     "instrument": "ドル円",
     "published": "2026-12-04T12:23:41+09:00",
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は伸び悩み、上昇分を削る",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBZWU5kU3dvRE4yTHZFbFIxZTQ3XzNMN2dJT3hvUHdhSXdINDhHYlREcUVqYXdTSlRJTlhSOFlWM2hRaF9NTC11VlFJdHVUcElvUGc?oc=5",
+    "source": "株探",
+    "instrument": "ドル円",
+    "published": "2026-12-04T12:23:41+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
   },
   {
     "title": "東京為替：ドル・円は伸び悩み、上昇分を削る 執筆 Fisco",
@@ -32,12 +304,36 @@
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
   },
   {
+    "title": "東京外国為替市場概況・12時 ドル円、失速｜FX・為替ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NeV80UzJfaDNsQmdvblUzTG5UeGdqdWxseERoQzN1djhzc3hpNkI1aDF6M216bHdmYm53REp6cGdpcFB1VUItQm41cHpjUnpBaEE?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ドル円",
+    "published": "2026-12-04T12:11:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
     "title": "マスク氏「BTCの長期的な未来は明るい」暗号技術懸念で15%急落も",
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE00X0pVQUJNLWpBM0NYeThXUlh0NGZmdjlrSnlMRXVTeWxBYzdvT0x3VmdFVUFFMnFQb0hNUG42a2xZVjBHelZpQjVXT0dmUQ?oc=5",
     "source": "BitTimes",
     "instrument": "BTC",
     "published": "2026-12-04T11:58:35+09:00",
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
+  },
+  {
+    "title": "ドル円は一時強含むが、１６１円台は引き続き重い＝東京為替前場概況",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sdE02VUpRaDhpX3JpdWd0d2Nja21OMWFwMFkwZTN1cnUyWXJaancyS05JZDNyaTFvWWRGeEtGZy13X2pZYVMyTQ?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T11:54:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
+    "title": "金価格、週間では2週連続上昇も金曜日に約2%下落",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9MNDk1ZHctRFpsNzhScUpBYXJhZ1VqU2FYdFJ1TWM4VzU3ZnBzRjZJZzE2djBNY00wNFVzVlR2cVE5YUFkOXlzZ2VIdlFLTmxxajEtbGZ6Z2JJdkdzZWE5dUxiUXdtYlBJVGh1QWNPOA?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ゴールド",
+    "published": "2026-12-04T11:32:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
   },
   {
     "title": "【FX】12/4 ドル円161円再トライ！米雇用統計で円安加速か？ ｜為替市場ニュースの振り返り、今日の見通し",
@@ -80,6 +376,14 @@
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
   },
   {
+    "title": "東京為替：ドル・円は一時161円13銭まで上値を伸ばす",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5fU3pYRzE2N0JrV09qZ28wemNrNTF3cnVPcEtqVm1TRW9ZUnJxNW1STzhXUTJXSWgzd1lrbnFPeVA2NTQ5V2cteUkzWnFLU2toT0E?oc=5",
+    "source": "株探",
+    "instrument": "ドル円",
+    "published": "2026-12-04T11:06:58+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
     "title": "BTC開発者9名が共同声明「耐量子署名を最優先」2027年1月提案へ",
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kSDVvVVdHdkZnSllCeHhoRlhMQU9lcDE3RGJjVER5NmVLTTNPZTVocVJvU1ZjVDNnM1Z1SmZ2LXctbTNoalpzRjFXdmw5QQ?oc=5",
     "source": "BitTimes",
@@ -96,12 +400,28 @@
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
   },
   {
+    "title": "通貨オプション ボラティリティー ドル円１週間９％台後半",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9VMFAtZFYtbURaNkxrQVpCNG5rLUUwOEpTYzE4dU9uVW5lWFdsc2I2TGhTcHpFUjY0VmRZaWtvSWFFM1V0b1d3NA?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T11:00:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
     "title": "ビットコイン急落、AI進化で暗号の安全性に懸念",
     "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNNVZzZVZuWk9ROVJQZUZSRW14alppN241LVNfWF85b2huVXZ3X3VDbFdUbzFBaFBTQXdkSmc4d3l1eXNDNFFiczNFYkZtOFZ1b015U2gya2NZRVU5M0pnSmRUZGJhZl9reXZCMWhGYzdSN196UEJ2a1dDbzVSTXZDVNIBlAFBVV95cUxPMjV1LVFCSTRzV0hUb3M5VkV1cVJvNkNiZUVWQkJhOF9vOUdmcm9vOTVKRWpvVE1Rcks3ZXBTelRacnhGdmZxYll2MC1XTjlsbDlmZHpwUTI4Q0FmMVJMeDhPZ1pXUHZydTlEMDZoU1MwVEQ5X2tCR1ZQOVFabk9WdkFtTHFMcDQ3SmhjRnZlUlZlRF91?oc=5",
     "source": "Chosunbiz",
     "instrument": "BTC",
     "published": "2026-12-04T11:00:00+09:00",
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は161円近辺でもみ合い、米雇用統計と為替介入への警戒感",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15VFh5d0VYc1puNEhjZkg0TWl0eFlkdURYWmlKSmgtbzZ5MGdVTlRFdzk3bmozblVlbF9QX0dKYUpuaDZvNjlOdjhWZFp1cmJSaHc?oc=5",
+    "source": "株探",
+    "instrument": "ドル円",
+    "published": "2026-12-04T10:31:55+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
   },
   {
     "title": "東京為替：ドル・円は161円近辺でもみ合い、米雇用統計と為替介入への警戒感 執筆 Fisco",
@@ -134,6 +454,14 @@
     "instrument": "ドル円",
     "published": "2026-12-04T10:03:00+09:00",
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
+  },
+  {
+    "title": "三菱ＵＦＪ銀 ドル円 公表仲値 １６０．９４",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFA3VlNocVUyUjMtYmNBUVBSaVJaMmxUSEZFeDhrZ1Fock4yc1kwQWduWXRYRDEtLVF4bXFPeERPSkowTW9kTktscg?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T09:56:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
   },
   {
     "title": "シティ、3カ月後の金価格目標を3700ドルに引き下げ",
@@ -190,6 +518,14 @@
     "instrument": "ドル円",
     "published": "2026-12-04T09:15:43+09:00",
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
+  },
+  {
+    "title": "【為替】これまでとは違う円安阻止介入局面",
+    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE56SHZ2MEo2YkZVOTZkZzFmM1JXNzdud1VqVmprMFhDVDhIV3ZDbUs4TTlDeGNQcUZHN0tsOGZfQWVPWl81NDlacGNIR05ZdnJZNE9pNdIBV0FVX3lxTE44cElYZnJuaHhjS3J2dV9wUnU3aVVJcnhZbkkwaXdfaldqVmJqREVNZXlJZUpnbzR6Vmd6VC1DQ0Z6dkU2MFZzakxPejkxd0gwQmtaYVpJNA?oc=5",
+    "source": "マネクリ",
+    "instrument": "ドル円",
+    "published": "2026-12-04T09:15:00+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
   },
   {
     "title": "ビットコイン急落、実現価格割れ 平均保有者は含み損に転落",
@@ -312,6 +648,14 @@
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
   },
   {
+    "title": "金価格(ゴールド)見通し(市況ニュース)：金価格は74.2ドル高、ビットコイン急落で安全資産に買い（2026年12月4日）",
+    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBHNXNkTXNiLU9oNDFQN0F6V2RCMm5pbE9jOFZLYVhHVzVZMmhZTG5iYTJZbVJ0NFVMMmx5TGliTFhiZ1Q0N2ZfVjBRX3l1b3BqemV6LUgwTE5BbTZtV2pyQkdtdV9vSjl3V2tROU9yUEszRno3UWMtRDFR?oc=5",
+    "source": "OANDA証券",
+    "instrument": "ゴールド",
+    "published": "2026-12-04T07:47:06+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
+  },
+  {
     "title": "コラム：株価反発に伴い円安再燃、円買い介入の行方を占う＝高島修氏",
     "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZE5KXzhqeEw3R3g5eVU0LXFoendrV0Z1aU1JUEROMU9wSWR4YTRGVDA5YnY2bVNfcGZ1ZkJTZVVtVHBtR1pwazYtajhwUHUtM0ZKTFFUVFdmRlVEeFFybkpxUkZYd1BUT1M0UTN3X3BiNlZyMGRJRThtbVI2R1lQMGZXSEF0UDJfYWZQaWZB?oc=5",
     "source": "Reuters",
@@ -326,6 +670,14 @@
     "instrument": "ドル円",
     "published": "2026-12-04T07:11:43+09:00",
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
+  },
+  {
+    "title": "３日の為替市場の四本値（ドル円・ユーロドル・ユーロ円）",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE10TTNlRmJrdGZXYXdmZjEzSnlQalRVdVN0V2hDMS1CWUFOb0h0Nl8xM1J3VWRLZ2t2WnlRTXd5bWdMbk0zQ2xUaw?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-04T07:05:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
   },
   {
     "title": "ニューヨーク外国為替市場概況・3日 ドル円、小幅高(トレーダーズ・ウェブ)",
@@ -398,6 +750,14 @@
     "instrument": "ゴールド",
     "published": "2026-12-04T03:51:00+09:00",
     "first_seen": "2026-12-04T12:41:39.828053+09:00"
+  },
+  {
+    "title": "金は２．４８％高＝ＮＹ金終値",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1DY1VFQUt6cEJna1ByZDRnSDB3Tnd0WDM4YlZYNk1vb203dko4cnNONXZ1QTU0OFBtZklqOEhZV1ZUMktWbkJ3eQ?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ゴールド",
+    "published": "2026-12-04T03:42:43+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
   },
   {
     "title": "ビットコイン反発、米市場開幕で暗号資産CEOが暗号化懸念を払拭",
@@ -1774,6 +2134,14 @@
     "instrument": "BTC",
     "published": "2026-12-02T07:45:04+09:00",
     "first_seen": "2026-12-03T10:15:01.126044+09:00"
+  },
+  {
+    "title": "NY金：続落で3641.65ドル、米指標の上振れで追加利上げ観測強まり米10年債利回り5％突破(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQRFdWdHJpdlZFX0xhTVJRd3A0TUtPWktvV0Vqb2E1eEk5MFV1dEUxUjlNejZEYzBjMFRiM3JqejUzN1VtdGRSaTRvVDRTamdMenYyTlp2U2ZsSFVaUDR3RUFmbnFNZDdlMEs0ZGh1NEJYelRGU3JaYXBJTVkxUHZ0dWpZRnNacWM?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ゴールド",
+    "published": "2026-12-02T07:30:35+09:00",
+    "first_seen": "2026-12-04T23:07:24.543877+09:00"
   },
   {
     "title": "朝のドル円は１６０．８０円台＝東京為替",
