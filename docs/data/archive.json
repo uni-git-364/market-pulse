@@ -1,5 +1,349 @@
 [
   {
+    "title": "AI暗号解読の懸念でビットコイン急落…アンソロピック、クロードによる暗号攻撃を遮断（中央日報日本語版）",
+    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1vWnFNZU1sN0NTSl96T2F1MlhUSEtKUm0yWWdEUlFoT3F0TDdySTV5NURVb1pXVnFLR1g4b0VsczdCVVB5U1U1RklMbUI0RWhHTlJ4T1dCYVlFSjQ5Q0oyRmtJeUdud0tlU1RjdmNwQUR4c1d5clVzc3RWckI4SUE?oc=5",
+    "source": "Yahoo!ニュース",
+    "instrument": "BTC",
+    "published": "2026-12-09T11:38:38+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ビットコイン保有企業、優先株買い戻し 資産急落で好循環崩れる",
+    "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhX2tJX3A3UElEdjNLd2dGM3IwVFljako4TnQxMDVWMFdEWmVrWXdxSUM2Zk9mNDRFZzctcEd3WjMyYWt1VkxrbngyZ3lLa2tXbjVfT2dfOVJrdkRqM1NBaWVCdW5jRFduT2lLRA?oc=5",
+    "source": "日本経済新聞",
+    "instrument": "BTC",
+    "published": "2026-12-09T11:31:35+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "円売り優勢、ドル円は160.98円まで上昇＝東京為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80MlZqZGppa1A5RXQtbGFGUVhxWjYycW9IZFgwakp6V0FLUTZ3QnFfaUE0SHR3X1Fvb1E0RzJWTG80TzE3RXFJVg?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-09T11:25:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "米労働省、401(k)の仮想通貨投資拡大へ｜セーフハーバー設ける最終規則公表",
+    "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE80eVVxRnlqX3hleTRSay1weEdvOENILXRUZ0d1M1FoVnNKVXFjNWxSMWg5X0Z5bTBIOVhoY1JpTmtsTXR6MkRfSGNoT2JvQQ?oc=5",
+    "source": "BitTimes",
+    "instrument": "BTC",
+    "published": "2026-12-09T11:18:07+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ドル円、底堅い 一時160.98円まで上昇｜FX・為替ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBMNWRwRUdnTzZCMFpfNjc2ZjdmQ3VYMVg3bmJlemtkV1VPVjlIdUFuemk3TFB3aW53c1J0alZNV04tUmRaU08zN2FCbWJpMzlCU0E?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ドル円",
+    "published": "2026-12-09T11:17:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は堅調、ユーロ・円は一段高 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1hZnluMldPVkgwVUNIZ0QyX0NnaEpFOGlMMkFlSWxHZFZlQzJsbUxJYldUb0lYZXdaY2UyVHQ0czE4T2FDY3lZTDQ2MG5ydTZhODFBWG1ZV25ZQnJLWEtoZXlTdFNVNnM?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-09T11:06:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は堅調、ユーロ・円は一段高",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNenBKNVlKb25PSE91VkoyT2lIWEtHb1MwMHB4UWNtem1hVGZaaGFVMkV6MnJPY182NkZfdmlpN0NxajVMbTBiS01vbzNldFJpblRqZkdHQmo0ZWU5aXB0Z2xtWWFvalV3d2FOVXJEVnZTeHRoaFZKbnJRNU5uREVhOHZjY0pMem_SAYwBQVVfeXFMTndJZ1N1MXZYZ0VYNEoxNXl5T1Z5eHN3Qm0zZzFveTJiNVJzVjFYOGotYTQzbWpBV2s0WlJVTEJDbXRpb0JKcy1sbm9GNmJ6OExLaEhTMG01dlRJTVU0OTk2NEtnb1NsWDA0Y3V4d01xVmtFTVd2RU5zY3p6U2l1Tk5MU2NtdlJSUEVOYTI?oc=5",
+    "source": "ｄメニューニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-09T11:06:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京金 NY金時間外の下げが 重石",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBKQlFicHZiY21oS2NRWFA0bE1LUzBMeWdkblkyWEFGLVZLRm9IMFhnZlEtLU0yeEJTZ2JaOWQxY29wTUxEa3E2VA?oc=5",
+    "source": "みんかぶ",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T11:06:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京金 NY金時間外の下げが 重石",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE96ZlZUdnJuR3M4TFRFZXgyUk9ycWtKcVN3NmJscjRmNHZ1NGU3UHJ1S0dET2lyYkpiTTFyZDZ1WFNmcVFSRXlzOQ?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T10:56:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "金価格は横ばい、Fed決定と2027年の利上げ見通しに注目",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBtY2IwbDU3X2xkUThaLUhvT19HUHRueFB5OHV3TnlBaHlZYk9jcDU2c1J4ZjdsWmx5RVItTDA3REtocFM1UUVnclVENXh0Zk5DRGIxUDd6MmNQXy1nSlRDVk96NDFTakFNLXBzOWtfcw?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T10:37:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は160円90銭近辺で推移 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBBcmR6NHZwNF9CZEQ2X0YxLWw1a2JfYVpsQUVXT3hXR2h0TUMweEJpZUhuTG9naktObm9LWE0yaVZDRDhLOWNiNlhONWFySkJNVDhLTENIaGFPU1k0bFV3SUt5UDBkeWc?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-09T10:34:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替概況：ドル・円は160円70銭台へ持ち直す｜FX・為替ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Nei1UWXhzeTNPOUo0ZkdaSEw3QjZVc2U4OVBXblRaa0Jidk1TZTJnRDBud2c3UFNKT2RGVW5LWW1PSVY0X2FNeGZ5cHg2SFZzYUE?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ドル円",
+    "published": "2026-12-09T10:21:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は堅調推移",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1hNjZuUDFCbUpCdkdiTkw1THotOXpaSlRTcGhzMEk5amxyMEVVX2N0Z1I4SjdEWjlLc183ZDZxWUlGOUI2NUdzR1o5c2czQk9zYXc?oc=5",
+    "source": "株探",
+    "instrument": "ドル円",
+    "published": "2026-12-09T10:07:07+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は堅調推移 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SM1N6c1MtQ3Jra3NJbXBqcy13d2E2aGMyMG51V24xLXY1VWVwNUlzV1VHa3VpZ1lEWGJkQVhmVkVUTUJQdUd2amFqRmY2M1RBbmIzV2VKdmZWMGhPWWwzUFpCZWNlckk?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-09T10:07:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ドル高いつまで続く？FOMC結果＋議長会見に注目！ ドル円162円超へ急騰なら為替介入にも警戒したい。",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9MNlNvNEN1WFZ3a3JTaEVUYkRadFZpa292NHhGTWNhd2pkZmUwR2NDWnphNXRRd0dGMUFVWGJST09fRVNQQVlZWUw4Zk1LMTFad2c?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ドル円",
+    "published": "2026-12-09T10:06:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は160円80銭台へ(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUE10N2xVZEg2aHhBRUwxVDhCNGNBWGxPeU9YQzJrNjM1QmVJY0xpYjdZa1dKU0RBUGJ5M2lRdWtLN0dvNVh2cGRWczYxX0tNdXhwSkhTa2hXaVVRZFJ6dWVrR2hGb3FjblNEeld5a3NJQzE0TEsxTF95aDN2eWtrV1cyTC0yVFE?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-09T09:33:46+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は160円80銭台へ 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TQ2FmNno3alpDMk1tX2twalNlUnExV2hHMjluYVE0V2dmTFRLQS1lb0R5MGRPdk5wblh0bTctLVBERmhxeDEtRExKS25rRWoyMWZuTGxwN1Vjdk5sb0YtV3pCb29TVWc?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-09T09:33:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ドル円理論価格 1ドル＝159.88円（前日比+0.46円）",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBjUm1Wc25UN2FNdkxoTmFGZU94eTBQQjRJeHFEcElYNGdlaU9RbWdYRmVYQkVIOEZXZjRlZVY1OEVudXpEWW9mRg?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-09T09:15:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は160円70銭台へ持ち直す(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZHpCNHo5S3NZd2gxTnVTSWlaRnpJVHk0cFg3dWpBd3NnQklocnp1aDF3SXNGX0VWS05SU19ab2R0WlBJcnkxY1lsOTBicmdXdGxzcVI5RnRwNEJzRFNlNm1ObkZiUE5rZjhKSWhkTFhlV2JRaDVBU0dhRmw2QS1fWTY1M1VidVU?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-09T09:05:01+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は160円70銭台へ持ち直す 執筆 Fisco",
+    "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5mQ25zMk5sSnltWUVNZmlUUlJZU2NLMndlYlNhVmNnRWFDNnVFQ0JqYnJmU3dwR2ZHOGcySFl4ZlhyQ19HVUZpdjQ1TVJiMmdNdWlJZG1scDI3ZG9UTC15TjV4QUxuZVk?oc=5",
+    "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
+    "instrument": "ドル円",
+    "published": "2026-12-09T09:05:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ブロードリッジ（BR）、自社株をオンチェーン化へ S&P500構成企業で初と主張",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQUzN0MUYwUjAybjRYYldaTFlyS2FYdVNEUVdLSk40enJOUWdNS0czOTMwWHdXd010U2xub2NZZUpHZHBCSXVUcUVzQlRtcUJmM1lua2dEU2pUVEtCdE9RSXZtX0JQdFVKRk5KVE16SlNXMGFleFlIb2dnNUxVcUZwMzFPRXRkdHVNQjlNTHZFWEpKdFYtd29aRUVVTkx1QWwtNUlpb3E3eHV1QVBiTG8zaGdSc3ZIMU5iU0hYM3NKNEJjMm5Va1dUYXpteldSNFRnRmF5XzV1Y1pSNHc?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-09T08:40:16+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "８日の商品動向、ＷＴＩ反発、ＮＹ金は続伸(ウエルスアドバイザー)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPcGdjbVg5clFPUGJ6ODVLLVRrcmpMOTZFZXJQbTE5ODNGYWR6WlBJYzFMZEJFZnJacFlFb2drSHNobXZPR1ZBdWsxNXpLeXVZWHR2WmpXdXhXNHFWaDdRQWtNbnhuQ2JmOFNBeGhZUDFmdk52MFE1YXo0MGJVcHFqdlpaN3pWNFk?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T08:32:12+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "FX/為替「ドル/円今日の見通し｜FOMC 利上げは織り込み済み ドットチャートに注目集まる」 外為どっとコム トゥデイ 2026年12月9日号",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBFU0RpWnFNQlpuVFI0ZXZFVDdlVTZzTzVrVFpMenlaaFlad0NiejMxUDh2NFRLNWVYQXFBYTdTQTE1MW1HWHd0M29DU2NjYkM1MkhYQXd3WVdVU0ZVaklLSDdYZw?oc=5",
+    "source": "外為どっとコム",
+    "instrument": "ドル円",
+    "published": "2026-12-09T08:30:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "NY金：小幅ながら5日続伸で3788.42ドル、米長期金利の低下が下支え",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOd1FCMXBWSlBDaHFVTGpLQkh1Y2pCRERUSGZxcGF2MlZfQl9uYU5RbGRCNXJfeDBRRUFTVXZqZUJlYk15N0gtZjRMejBiNlRzdWJJdTY2dDdlSjYyUlBIOVRRd2JnWnlGVUxVOHBPZi1mS2plendCS3dDcTZXWnFRR3g3TzFQWmdBclZvS0V1YzFqZmlRd3E4VXJUM1NTOXFsdXo2VGtVN3FjelQxaWdPSGhWN1NmMzlTQ2VsR3hIcURsR1M4T2lHbk5LbjhIcUc2TVVrX0MwZEQtZDRr0gGMAUFVX3lxTE4wbHlSMEV0TDZCbTFHbTZUeVNUMTZqckdGQVh4OXFoTVBlZTJhMjBpSklEZ0R5c1E3SERJVEFuSzhlelZKTTBBN0dDLWpPZnVpanZJYlRYNm0ydTNYNEhIYm44UXE5S1pWTFNSYXp4UTdwRGs3cDU0V3dqN3p1Q3hQQklUbjd6dFRMcGRP?oc=5",
+    "source": "ｄメニューニュース",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T08:20:54+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "９日の東京外国為替市場見通し＝ドル・円、ＦＯＭＣ控え１６０円台後半でもみ合いか(ウエルスアドバイザー)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQME1xY2xyMFRvcFdGejNjdHFHc3pabUJMLXV3bmhZbEFDV2NaQm1QS0pqVUZUc0xoeHV0a3BTZFlXcHR0MXUxT0pnZHRQenRBTGdRMm94MVpNRGFoZXN0ZThsWENvQXpLZEZ6d0xJQkRuUkxFWkhrQlJ5N0s5dE1ESVEtUGs1NVU?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-09T08:18:55+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "東京外国為替市場概況・8時 ドル円、小動き(トレーダーズ・ウェブ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZkszOEQ1WTZsdnJYX2hvMGt2QWt1U3hTZ0E3MXlhYmg3RExUT3RaRmItVVJCMC1tdjI1ZWlTVy1Kb3IzbW93RUU0eDNsWExOa1dVdno2RzVEdGdpQTdwX0lUWTFQbDJsYVNXb21yR1Nab2NqMU1waldzYnk4bTAxNkphSmM2d00?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-09T08:06:05+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ゲームストップ、ビットコイン3億2900万ドル相当を売却 購入価格を大幅に下回る水準",
+    "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOd1YyY2JkWHA1X2RDdzdtcEpHME90RjFBTlFadFZrTGtmdUlUNEcxcV9EamRpXzFHc3JGd1NfMGk0aXBLalAzNnJ5NjBCYW1vbTJycTdOS0YzZVpWWlBidk5qb29SdUNoVDFoS1A4bWxpWmg3TjQzd2lnc2YyaFVMY003LVRFZFdpS0pNVUNyeS0zeEVnS0hBekNHODJJc2czYjVkQV9BSTdDWmJ4MkpoVUhERTJYRUhDOW1UZmZxTGMtZw?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-09T07:50:56+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "NY金先物は小幅ながら5日続伸、米長期金利の低下が下支え｜FX・為替ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nU1hOckNyWVMtdmRfRHhjTFJLUTBUZUFOTWhCVVVnNGVZRlljUVUyZTBNaGp6N3Z4WGxwM0hhOUFCY0g0dnc3UGN3ajBMOGNnMUE?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T07:50:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ドル円午前の為替予想、FOMC 利上げは織り込み済み ドットチャートに注目集まる 2026/12/9",
+    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1uZzRwVnhkY3UtY3NSelRIWU1hckduanhlUk96cDZ0VVQ5RWlUNzlQVXNFc01Cb1JSMVZqMWJYd21sM2tLZ1FPX1JVTTJSR3M5VzJtMTc1UXVhSFpIZWVma2VpVQ?oc=5",
+    "source": "外為どっとコム",
+    "instrument": "ドル円",
+    "published": "2026-12-09T07:38:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "米ドル/円は2027年も円安トレンドが続くのか？ 27兆円の為替介入でも円高にならなかった2026年。年末年始の為替介入は、むしろ米ドル買いの好機か｜志摩力男の「マーケットの常識を疑え！」",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBmREFSZC1icFllMTBrdXdDRUdwdWxZUEUwQWFWZDZILWwxNFI1TWg1MHlld1NtdmZTTEk5R1JsMHpvMmRLRUo4VTNWZVE0M21HT2c?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ドル円",
+    "published": "2026-12-09T07:34:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ビットコイン価格は17％反発も再急落の恐れ、米利上げと物価指標が年末相場を左右",
+    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE54dFpjUzBBV0FENkphVHZGRC1YWTI2WFRkUmc0enJPcTlzbWlzYnc4ekFXb2xOcExubngzQUFnVnJRblR3MExrajhuQWtMUVFSMXc4dVFERHBjQQ?oc=5",
+    "source": "Forbes JAPAN",
+    "instrument": "BTC",
+    "published": "2026-12-09T07:30:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "朝のドル円は１６０．７０円台＝東京為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBqaHN2VXFBUm5vamp0Ukd2X2RRQ2V5ck1xQ1pWOUN5ODdGcXR5QWNYMzV4UFU3MndMN1paZnNRZzNsaFBQZjd2Mg?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-09T07:18:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ドル円はやや上昇も１６０円台で膠着 明日のＦＯＭＣ待ち＝ＮＹ為替概況",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80QkdMWm04bFNqZk05LW40dFA0bTFTNktzU0lpRFZkTzZkVWFETXE4Y25RVWF0SENTeWNsM1FLNXdKR2xQcTZYeQ?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-09T06:35:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "小幅続伸、米利上げ警戒で上値重い＝NY金概況",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5LSHdrSmJuYzBydkxGNE5McVpzajZSWkJkbU5ISmJDRXpNd3ZIM2JNdERxS1lBdWhRdWtFY2FRQTlhQ0lZUVFlUQ?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T06:25:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "新規発行の約13倍を買っていたDAT企業が失速、ビットコインの『買い支え』が消えつつある【エックスウィン】",
+    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBGa2R3RmxWdlg3NlNiN1A0dE9Ib085WjI5azk3c2VHYlc4ZVR2XzNFX21xYkJCcC1lYXdOTzA3elNJeXRxNVVF?oc=5",
+    "source": "NADA NEWS",
+    "instrument": "BTC",
+    "published": "2026-12-09T06:00:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ドル円は１６０円台後半 ＦＯＭＣ待ち＝ＮＹ為替",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9yckJSc0N2blhuMnBEQUVKRHR0UEh2ZWFHdU1MYXFHNG9TNTVkS3Y0bjNKUTh1SVhkUTRKWHNxb0NKcm52RmNxNw?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-09T05:46:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "【27年の金相場】歴史的高値5594ドルから3000ドル台へと下落基調、米利上げ終了なら4500ドル台へ巻き戻し",
+    "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFA0RWxLOXROVDhza3RfNWVEdnUxNFJ1X2ItTVFLdjFiUlNPUjZVa0N2M1ViZTZ2blN4bzNWMDhQMGtPbmkwX3hqOEx6MFc?oc=5",
+    "source": "ダイヤモンド・オンライン",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T04:50:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ロバート・キヨサキ氏、ビットコイン売却局面での再投資条件を公表",
+    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9SWk4wSWpBWnFpSmV5ekxVVzhCQlpHWmlhallIanEtYlZJamwyRlhabkRhdk54aGlvTW45aGlMTGVCZXMxbnBualVZRExPaVkyTzZ3clNQT0ltMjMtUDZfS3M0QVQza2wycnk4clhXY0JEN0lLanpR?oc=5",
+    "source": "BeInCrypto",
+    "instrument": "BTC",
+    "published": "2026-12-09T04:20:39+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ニューヨーク外国為替市場概況・4時 ドル円、底堅い｜FX・為替ニュース",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2Tm9jWWRxYTljSTU4VVBKUkRjT2ZsWHltUU9vb2VqQnItQkRBNkR5aGFPd2dfR3RoLU82T0NodWt3TXc3ZFZFekZjWkJid08wZFE?oc=5",
+    "source": "ザイFX！",
+    "instrument": "ドル円",
+    "published": "2026-12-09T04:06:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "〔NY金〕5日続伸、3797．10ドル（8日）(時事通信)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVDVTdFhzZGlEZDVmTGE3S3FOdXdzcmZiSzNNN1BkRWp0d1lHbVo5OHhGd3FnbkVDRlN1ZkpBVEw1SHhEa3oxTVNaRVZoV3ZpbG05cDJ1U2dNTHpGNGlrWkJNUkxvV25Yd3hTWUlvMkpTeWhVMlVCMWhsQUMxQ29tVXI2WjliUms?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T04:02:59+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "金は０．３２％高＝ＮＹ金終値",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92VUtkeVB3QmNnMEpmUU03Uy1nWHI0NHZXcDZSUzU4blk5bjdOblFqR21seWJxQjVacjdOWEE3aTg0Sm1xVGdTV1lkb1dGem1qQVE?oc=5",
+    "source": "株探",
+    "instrument": "ゴールド",
+    "published": "2026-12-09T03:54:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "米、退職年金制度401（k）で暗号資産投資を認める規則を最終決定 相場下落のなか",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOY2JiZVhiUTN0YXJCdUhWcTl0YU1qQjlqcUdNS0xVSi0ycXpWOHB3SHBLR3ZzMzVyZHFsaTZRaXkzWEdoU1U5YU1OVVhUUkRBVGxJU0FLY2JrdGJDTHVGRU9BZkI1U0FWS2RpR1ZMTHhnZFMtMkphOWR5T1M4T2lLUFJVc25NanFIQ2FKeUZTLTA3QzNwaUhwbU5EeTFDOV94eTJua2l0Z3hnUE5RUDJ1WXM2UHF5VGxLcVVOc2diWlFYQ0ExaE1J?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-09T02:15:04+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "マイクロソフト、AIが量子コンピューターより先に暗号を解読する恐れに警鐘 新法制定を要請",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYzlvZEpJdWw2UHhFSndzQ1c0WW5JMmozemZ2Um5na3JyaHNocFRqOHEwUzNjckViWnVyWmEzTl9nMmozZVY2NHh0VThSSEJvN3FjT2hkU2xqMmJyMWVtNHNoTHJvYi1uZHNhcHoyMkprRF80LUNRWlp5ZWYxM0s2MjJVOG9FbTRjemFlZk9BSDhDT1pqa3VUNEJFbnJJaXE3WlZEZVFleUFrZTNWMkNJa3ZnWkVyTDJFTWpmblFXUWJTUUVWYjVLYllR?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-09T01:30:22+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "ドル円、買い一服 160.60円台まで伸び悩み｜FX・為替ニュース",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aYVBEM2pnZTJCdzg2ZGExYUh3ek5tNUptTjNCeHZTb0dyakg3OXlJbUY0VVctVU5zQ213bDh1VmhURFVWUnc1U0tvWktEMGs3YVE?oc=5",
     "source": "ザイFX！",
@@ -14,6 +358,14 @@
     "instrument": "ドル円",
     "published": "2026-12-09T00:40:00+09:00",
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
+  },
+  {
+    "title": "ビットコインの先へ ウォール街の金融大手が描く2027年の暗号資産戦略",
+    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMFJoSWFHY2ptUm1nR2VnQmt4N2RBV1ViV0FDY1g4dnFrbnNrWlA0NlRZU0pNYTU1TExHc29wNHpsLUZfX2RaTG9UQ29QZmg5MFl5dFRNMlE0eERHVlg0c0lDVVJYYWZXeUJPNjNQWlloQ2ZVNENWSzBtbzdzTkRKU2hXRDh5amkxWElTZ1JheTVra1NWTFk5Q29FNWR2bHdjallvdXktb1ZaVjVHZmROOFlLMDByYjFxY2NEWGlYVWxuUVZlOThFOEZzSmh3WFk?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-09T00:30:25+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "テザーがイーセナ経由で、トークン化ゴールド XAU₮ を DeFi の利回り基盤に変える構えだ",
@@ -72,6 +424,14 @@
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
   },
   {
+    "title": "AI・量子コンピューターによる攻撃からBTCを守る ビットコイン開発陣の防衛計画の舞台裏",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYk5zajctSndneHpPMERGR0ZwTFpjZ1JqWEFGUTlPTmFSNGpDejU3UGMzcHFVYnhFV2k1NFlVcUZaNVBCQktlSkltSDhrajFFcTRFX09xSU9aT0YtT0Y5Z1NZYXMzeklSY0dWaU9kUm04S1kxeFZCRlRicmFlb0g1Nmw5WmFfQlhQcDd0T191Y0gzZGRRdWh0bEhmUWc1UEItZE8wNlg3bDVqZTV1NzVVWTVhUVQ3NGcwcF9rTW5LMA?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T21:49:16+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "ドル高の動き継続、ドル円一時１６０．７０レベル＝ロンドン為替",
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBSdnFpcTdfRTNGTFN1eVpWWE45dnRtYjZNcDlaMWN1TDVHWFUwNklHcloweFBzYVRMbzVMWWU2V1BxVi03ZklGbA?oc=5",
     "source": "みんかぶ FX/為替",
@@ -80,12 +440,36 @@
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
   },
   {
+    "title": "ギャラクシー、UBSの富裕層顧客が保有するビットコイン（BTC）の現物ETPへの移行を支援",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa0lHcXh2djRfU0hTZkNZZzl3Sml2QjJFLVpWY1gtcU1uZTBteGd5c2h5LVBaM0RZWTV1alpvbjd1Z2JlTnQ2RTladjhFMXJJUWtHUWZodWJjUWhiSlBqQ1Brdm1SbzNwVE5RVGYtRVM2alFsTmFtVXM2UjFILUdLWjQ5d1ZZSWNYblJZa0VYSXhNUlgxWUNMRHg3MEFGbGZNSlZtVXBYZjVQbjJyNVMyNDhRREpaSFhldEE?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T21:30:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "ビットコインはいくらまで下落するのか？ Bitfinexは3万6,000～4万ドルが底と予想",
     "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQk0yeW5jZExpQ2lsRjBSdHZjVnM1c0hGLTFfY1dqZkhBUnRXUVNVME5JSkJyVkd2Y2tiX3E5SmZqZDliZlI5cmRQNU9YQzlxUWtnMHNSTnREOWpldjZMbHVIb3JaVHllX3BuLURCc3BMUjl5QWgyajIyUzdaWTI3Si0waUVTVWtjNWNF?oc=5",
     "source": "CoinMarketCap",
     "instrument": "BTC",
     "published": "2026-12-08T20:50:33+09:00",
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
+  },
+  {
+    "title": "ビットコイン横ばい ETFに資金流入が戻るも、オプション市場にはなお警戒感",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPRkM1NUtqckRjR0JLUjFOVENLRVNnVlh5cFNtYmhLSkJOdWsxWVg1TEFpQUJQeFJVY1Y5dkFRQ1ZvdnpReW9hQklhYlJmbmwya29IRlpRR2kyUUo1Mi1JUTBHN0NlaS13ckNuN01XWlE5MW54RTJteUJXX2dlaHRkV3VUNFM5Yk9nMmU4RUQ1eE53Q3F0Nk1Kc3BUQ2FFckZfVnluNGV5RUVBLUpqVTlSVzhwenFPaVZzWkUxczV4Nnd5MldQNnpNQ2RGdk9FLWFsbWd3Q0l3?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T20:37:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ビットコインの耐量子アップグレードが具体化 銀行は移行に遅れ",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOZWNnT0VoRzFSZzZ1NF82dmlPN0llSTB3dzA0d2tXRzVyUVRDbzFvQ3pSQzhpemFTazl3UW9zQXVfMFh5ZmlvdTZuejhreFlLOXIxQjBwdXNmcWJnTXNIbEtTa0h5TlgzVDl6X0ptZVF5SjloOVZKWWFBbDVFMFJzakRnTURERDlMUlU2NnY3WjdESzVyVThMbVF0ZHgtVnA1T2R3WUdoMGNLekgyZDAyWWxCMUFobmNjWUkzTmZxZ3AzbUhSVXdGRS1vRnFKc19Jb3Jz?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T20:15:07+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "ドル・円は小動き、豪ドルに買戻し｜FX・為替ニュース",
@@ -110,6 +494,22 @@
     "instrument": "ドル円",
     "published": "2026-12-08T20:00:00+09:00",
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
+  },
+  {
+    "title": "欧州為替：ドル・円は小動き、豪ドルに買戻し(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbWFOUC1kTTlQNDBqSDlNMTg3X3FzUmp6d0NNX3BlcE9tMXhPVldvX2NRemgtaVRUV3pIYkNPdmcwSEJhcTlJSzVyVmpGX2FVOHlOdUxrYnloOWduYWJIUlhPYVUxV0JfRkRsX2tuWTBQTFNLM3RYWVlTeTRGaGFZTmhqaHdOS28?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-08T19:57:25+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "米FOMCプレビュー 12月の利上げでビットコイン（BTC）は一段安か",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYVVURDJYcnZvdGU1M2NlZnNJeXZ5RXcwTDhmelozVmtJdGJzZDZUMktaN1VFdXQ0U2VpYmc5X2lFZ2dIQzRNdzc2QU9xd3Mzb2lGZVZmdFJSbUY5WGNMSDJlZnRxU2RUY2o1ckM5d0l0eXpHazBfRUs3aGtWV0MtVHZjenE4UnZpMlBtX2kxTjhUZHBzNWEyaHhNUE12YV9LWGp6dHdUMVEzRVlnME5ZZGcxQkxBVE11N0xaU3NSNG4?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T19:52:32+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "ドル円１６０．６０近辺、ユーロドル１．０８５０近辺＝ロンドン為替",
@@ -158,6 +558,14 @@
     "instrument": "ドル円",
     "published": "2026-12-08T18:30:00+09:00",
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
+  },
+  {
+    "title": "欧州為替：ドル・円は小高い、米金利高で(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbzJkRUo1UklxSDM3bGtaV0pnNVhOWldMbWFvMXhna2VuemxYTUI5VkFJYzloMlFMd3VqZFc1U080VEd6czZsOG5pSVhRSUI3X3pnYlFERS1fdjNlemM3ZTlqLU1KcE5USk5zOVI2aGNCaGluZ0RBVHpRVDU5OVNqb1hvRk5IZHM?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ドル円",
+    "published": "2026-12-08T18:24:03+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "米連邦準備制度理事会（FRB）の政策決定を前に市場はドットプロット（金利見通し）の発表を待っている。",
@@ -240,6 +648,14 @@
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
   },
   {
+    "title": "通貨オプション ボラティリティー ドル円１週間７．４９％、２００日線に回帰",
+    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fVEkyeWdSSUR1Z3hYbEVwQTRSNE9pN0JtaW5sZ2QyVWFiYzg2T2xhcUpuanlyMG1haUlaSFNIVU1TVENidXl3Zg?oc=5",
+    "source": "みんかぶ FX/為替",
+    "instrument": "ドル円",
+    "published": "2026-12-08T17:17:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "東京外国為替市場概況・17時 ドル円 伸び悩む｜FX・為替ニュース",
     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9TNUVvU080bTRlNU5fT29HcjhWOXJkT1JRT2NRRG9IWkROaEF5WHlLaThxSjFicUFnNjJpaVd0T20zR0hvM2Y1b3NRY0tVRGxHclE?oc=5",
     "source": "ザイFX！",
@@ -304,6 +720,14 @@
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
   },
   {
+    "title": "米日金利差拡大に連動した米ドル円上昇は続くのか 野村證券・後藤祐二朗",
+    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5jZkZ4UFJwcEp0dk1mVnBQVk9RQ1dBek9xSjRtN2JSYnRqZ05Cb2I3MnZ5SUZwU0NPMHJmT1M0a3VBUjliRjZZVG1ESmpzQXpkS0tqbVBQLWpTTHZQUTlz?oc=5",
+    "source": "野村證券",
+    "instrument": "ドル円",
+    "published": "2026-12-08T16:00:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "ストラテジーがビットコイン追加購入、500BTCを約39億円で購入（あたらしい経済）",
     "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE05cllBaDdGNnNDX1J1X2lWMkhaRTc2bkxORTFHX0ZBZ1Izb2xyUm0ta1pBSmhNRnNNZnl3WDhxSDNwVk92bFdJYThHMFlvTGRIczVkbmhEV1A3NEhqdTRzcDRVbzF6Q3k4amg1bnJ2TXpRZ1J6UGh2UEhxWDE5NUU?oc=5",
     "source": "Yahoo!ニュース",
@@ -366,6 +790,14 @@
     "instrument": "ドル円",
     "published": "2026-12-08T14:37:00+09:00",
     "first_seen": "2026-12-08T14:52:39.612497+09:00"
+  },
+  {
+    "title": "ビットコイン急落で4社、借入金返済のため計1100BTCを売却・引き渡し",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNT0pROU1jUTFFV19hSm02cEE0OGpqUU9Ccjc4WkhUQUE3emh2MjFBbFhxX2NMSHkzdW9PeDVMWXp4QUJ0WDJ0WHRkY3c0dWV5SmZTM0l4VTh5NklneVZacGE3bE9ZTklFMjU2OFZMQll5OHNGOE9iWXFLdDJINU9JS3JVSkxVcDhSbmx6T3JOY0F0Z0NZbXBrMi1uNjZpOTFTd1Z3RER6aVI2dVNYcU5ZN0dRZUlrSHRvaEdsVDQ3MXl4bmdB?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T14:36:13+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "ビットコイン暴落、AI・量子計算技術による暗号解読リスクへの警戒感やNVIDIA巡る悪材料、デリバティブ市場主導の強制清算が重なり（仮想通貨市場レポート 12/8 号）",
@@ -510,6 +942,14 @@
     "instrument": "ドル円",
     "published": "2026-12-08T13:12:47+09:00",
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
+  },
+  {
+    "title": "東京為替：ドル・円は小じっかり、ドルに買戻し",
+    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DRGZyaFVtanlrMVZqVVpkTG9kNGdnaGZnMTA4NHZtWlgzWUc4WGtsaG5qOFZaVDBjeHZWRnBlY0NVd29vb0ZGV0pBaXFFQnR1eFo1bHNZdy1TNXFDYlNEUA?oc=5",
+    "source": "株探",
+    "instrument": "ドル円",
+    "published": "2026-12-08T13:12:47+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "東京為替：ドル・円は小じっかり、ドルに買戻し 執筆 Fisco",
@@ -688,6 +1128,14 @@
     "first_seen": "2026-12-08T14:52:39.612497+09:00"
   },
   {
+    "title": "ビットコイン開発者ら、新たなセキュリティー強化策を提案 暗号技術への不安で市場動揺",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLWpsdElJTUxTem8ycEtxRmdDaWFSQkRlWkNxMFVseVRIVWdWNUZUTUwwbjJPaTFacU9SaF9IUzFNbkhfem5maTVNbkdaRkpyampWb1VYckJmSjhjcmd4RmJuVlFrUFZUS3R6RjFqUGk5TWxvQ1Y4cU5vcjY4bnlVVlp4YUxXcV9ic2hZWjZHV2czTG5PYkxHdUFYNzlrMUtTVjVqZy12VmlvU0RBRTNhbEhpZnJUaUpTNG92d0E2T090RlNaYl9oOGhn?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T10:27:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "ストラテジー、500BTCを追加購入へ。資金の9割は優先株STRCの買い戻しに",
     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Hc0hHQ1k0c2Y4TkFQWDcxTUo3V1hVTXF4bkNlRkNLa2loY0tHZFFXSXlKcW10ekMtTmZvODRMRi1qQ05vYkR6SHVLZmdmb1ZFeHQzYTUtcHBWUm1sS1piQzFSbWs2VFBlOFhLTnJodEo?oc=5",
     "source": "CRYPTO TIMES",
@@ -744,6 +1192,14 @@
     "first_seen": "2026-12-08T14:52:39.612497+09:00"
   },
   {
+    "title": "米上場企業エンペリー・デジタルがビットコインを全売却、ソラナ保有企業は13週連続で保有増",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1hb0thTlFibHhJSVpJbFFLaTFLSVRmblpUTk9MS2NGcE1NRVg1U0tpUHZTdjdlU3djYTdoWDRZRDJtdGJQaHFpZWt5X09mRTkz?oc=5",
+    "source": "Iolite（アイオライト）",
+    "instrument": "BTC",
+    "published": "2026-12-08T09:58:26+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "ビットコイン現物ETF純資産総額、560億ドルに減少 6週連続の資金流出",
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNZzd4V1h1cHJoeXZ0Nm5rci1qZXlDQXJNbnZyZmtWTEdMMVhBakpwdUlZclQ4dmFMQjBuZHdpZVl4WnZFZ3pLRV94dlFoTTN1Si15cS1DbGRtWXVqdW5mQmJ0ci1DTVhBMFFJOXAxY2VyX1BxbzRqTEwtd0ZDZzl0ZWhiMEczR2ZpOWo4WUczLW1XeHFINE84OTRFSnBkckNZRWxCSTZEbkFuYmZibWVzcjEtOUo4b2V6eHpHZ2I3Ty1hc2dDWld4ZnpsRzFBcnM?oc=5",
     "source": "디지털투데이",
@@ -766,6 +1222,14 @@
     "instrument": "ドル円",
     "published": "2026-12-08T09:34:00+09:00",
     "first_seen": "2026-12-08T14:52:39.612497+09:00"
+  },
+  {
+    "title": "ブラックロックなど9社、ビットコイン開発者の量子コンピュータ対策計画を支持",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE51eVFPTzVGdkxJT08zTlFXd0NtcGtPS2Nzb2RQaUFkeHQtNlZ1WFlKcC11Z0Nsb2tMYWJZN0JFcEh0bFo2NDE0VnQtaW9NN25a?oc=5",
+    "source": "Iolite（アイオライト）",
+    "instrument": "BTC",
+    "published": "2026-12-08T09:32:32+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "ドル円理論価格 1ドル＝159.41円（前日比+0.10円）",
@@ -920,12 +1384,28 @@
     "first_seen": "2026-12-09T02:23:58.298893+09:00"
   },
   {
+    "title": "NY金：反落で3798.87ドル、原油高が重しとなり3800ドル割れ(フィスコ)",
+    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONjFLN3NsNWc4b1ZDemhIdVRpb0ZZSW9MSmc4NUhLZnBQMzFjeWdfNVNIOFNHNXlaNGdwX20tSTZPTEF6bEFycjZDVEZMVUNUMWtBUEdpLWlJbmxHWTNDaXpyMWpmNkhkSmRTWEVSbjJhY1FrejBsQjNTUmVaRFl1RzZzME9FRHM?oc=5",
+    "source": "Yahoo!ファイナンス",
+    "instrument": "ゴールド",
+    "published": "2026-12-08T07:33:10+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "NY金：反落で3798.87ドル、原油高が重しとなり3800ドル割れ 執筆 Fisco",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9PaEsxTVhpYnA5bjhJdG1fdVVsNlFWZno0cFJ0MkY2RnpacVVLOUx3OGNqNmFpTFpGNEdPUHlZVmJWdUQ2ZlNzT0NpcnNOMTFQV2NQOVZOV1dVQjJ3ZWRMOUw0dUkxQWs?oc=5",
     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
     "instrument": "ゴールド",
     "published": "2026-12-08T07:33:00+09:00",
     "first_seen": "2026-12-08T14:52:39.612497+09:00"
+  },
+  {
+    "title": "バイナンス、約34万ビットコインを新アドレスへ 量子リスク露出は週3.7％減",
+    "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5mTzZhalBRNEpaeW9KVWFtdS1SQk45Q295OTJqVllDVUg5dU8wLWg4dm5MZGp2Sk5UQ2pnZGZpdnBCREdjeXBFN1pnVjdZSU5R?oc=5",
+    "source": "Iolite（アイオライト）",
+    "instrument": "BTC",
+    "published": "2026-12-08T07:30:33+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "ビットコインを約55億円買い増す企業がある一方、全額売却して借金返済に充てる企業も相次ぎ明暗分かれる（NADA NEWS）",
@@ -1000,6 +1480,14 @@
     "first_seen": "2026-12-08T14:52:39.612497+09:00"
   },
   {
+    "title": "ニューヨーク金先物市場概況･7日 小幅に4日続伸",
+    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBmYXFMM1kwQ0cxalZQdWxVM2lkdEhRNkdwMlRxdjdXdjYtb1VKV2p6MFYyYW8xNUowaXQwNzdrRTNmQ2MxYnJkdXBWSVE2bWpENjZ6WGR3UXRIX3BITEpRdnhtMUpzU08tSEZ2Wk5DYw?oc=5",
+    "source": "TradingView",
+    "instrument": "ゴールド",
+    "published": "2026-12-08T05:28:06+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "小幅続伸、米利上げ見通しで上げ幅縮小＝ＮＹ金概況",
     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1oY0dweXJiWi1vWEFnbnQteXlUZnE0RzlNcXdtMkxGallFOUUzN0s1RE1Qc29nV2wzeVM5ZFRSbjBLWk1JZURRcQ?oc=5",
     "source": "みんかぶ FX/為替",
@@ -1040,6 +1528,14 @@
     "first_seen": "2026-12-08T14:52:39.612497+09:00"
   },
   {
+    "title": "BTCニュース 量子耐性を備えたビットコイン決済、コストは最大200ドルから約1ドルに低下",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQa3dISXdkMlNDUTRKVEl5WGNIVWZPUVFsdGU1ZV9hd0VCTzV4anNZaDVNbVRkLWc3Z3ltUWM3MDJhbHlIZ0sxUUFxZHZ0QnlpRjQzRkk5cm1VVWNKNk50WFh4RjA2a2FhY2JSRkRuN3VadWIyd21GVG54UkVMMlQtR1BlbHI3S0d1VjlvbVppeGJlU0tkYlVya3FfSmJjdnJuSXZQcWk5VmRPWGROMU1EeDJkY2pvdzVnVlp5QWd3?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T03:23:11+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "ブラックロックら9社、BTC耐量子開発を支援｜1,500万ドルの支援体制",
     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ISnhRb25SU0dVUzlFaHB5b0dWMlZRMmluUm0wMldROV9Cem5HSTVWSmVqdDE3eDBRR0ZoVkdla2FXUmJoX3VHNGZCNVJYUQ?oc=5",
     "source": "BitTimes",
@@ -1070,6 +1566,22 @@
     "instrument": "ドル円",
     "published": "2026-12-08T01:47:43+09:00",
     "first_seen": "2026-12-08T02:48:53.588940+09:00"
+  },
+  {
+    "title": "ビットコイン、4万800ドルに到達 実現損失は過去最大の81億ドル",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOE9SSHVEVzZWR1FvT21tbTNfV0JIcFotR244NzVkSlhmRGk5Q3JyUWxaSDZmUzFZa3E3eDEzdUg3bHVPdGxwTGsybUU4QVRqand5V2R3Q3lCYlB3TTd1a0E1WlZCN2U3Vjg0eFNncUFnVUxNZ2xtbTgzcDBwejlfNER3MEhfWGgycjl4cjQwdF9ONXpodjhncDBxUWhrWGdwWUtxRDgzS3FQMlJHTDNEMkM2R3BmUWZRU01YaVBMei1abU0?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T01:47:27+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
+    "title": "ビットコインの急騰・急落、頻度は10年前と変わらず その意味とは",
+    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNSE5ONkdvVXpLOXd5WUpUT1k0ZkdJRDdIeURZUXJqNTdaYWpteTc2UWRIcDBNUGVTWHFUcHRfSnUteW1WUVU3LTNwRGplRVhEa0dMZkFiTUU1TVhrNEpBelZ1d094MGVBVV9xcUE2Z1NMdGY5azQzV1otdmVLZUpTZGZHOEZqWXhZMjJCY19lbndkcUYtT2tVXzdOTUI4OGMyR2ZXclY3bmowNXZSN0ZuVFdfNEZHeHFtVWhKUnhzYXJteTJoMmJV?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-08T01:27:43+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "Coinbase Soars 7%, Circle Up 5% as Bitcoin Rebounds: Musk Sees “Plenty of Time for Bitcoin”",
@@ -1174,6 +1686,14 @@
     "instrument": "ドル円",
     "published": "2026-12-07T21:43:43+09:00",
     "first_seen": "2026-12-08T02:48:53.588940+09:00"
+  },
+  {
+    "title": "BTC価格、フィボナッチの重要水準割れ 急落局面は底打ち間近か：Crypto Daily",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOc25SbVF0THowOHBzdW91QTNMMTZadkQxWlh2RExUTkl2MldsQ09qQ2hNSXR3MTdtT1lKNEUtQ2hxMzRvcllUTGR0YkNZa0lwZ2Z5emgzbERWbWhvbE9rbkFRZU5MRXlkRUNsYUZFT1J1V0xSZmF6NUlmMW8yVzVzVmYxamMzOFVrNG9VNHJFbmZEbWo0Mkp6bklNaG5XUjZIZDlGQzhMdTJIeHNleGRKc1NpTllueFA3SmwtVjJEWjh4RTdGekg1T3RmXzRXdw?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-07T21:33:00+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "ドル売り優勢、週央の米FOMCを控えて ドル円１６０円台前半＝ロンドン為替概況",
@@ -1536,6 +2056,14 @@
     "first_seen": "2026-12-08T02:48:53.588940+09:00"
   },
   {
+    "title": "ビットコイン（BTC）、スリーアローズ破綻以来最大の週間下落を経て2％反発",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPd1BQX20yMmhoRElBQzZDRTlTMU9UNklrbTIzaV9maE5OeDl5b1pwN29FYTJZQjlHRDl6Tzk0RXZtamNEOEZHa21jSFhWank0TGkwVHNwOE84b0tmdnBlYWJqdzFxeEVQQkNJY1ozdE5mUDVUQ21GRmZ6TkFacU1UaExQSkFtcXV6cEl0Zl9mWkRGQzh5LXl4a0dRSDJhMkFaVzlHQnZub184V3VleTZyTGltUVF0WW1iamc?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-07T14:27:16+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
+  },
+  {
     "title": "東京為替：ドル・円は底堅い、米引き締め期待で 執筆 Fisco",
     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mXzZuYTJJX25GdmdOUlRKLVFyWm5jaS1iOV8wVEgzOHhKWHdKUWRBVEF3ejB6bVlMUm1peFk2bmpPeHFob3ByeWJnYTNXN3Z5YVh0UU1Zb0xQdE9CX2JYUmdSTzhzZTA?oc=5",
     "source": "Investing.com - FX | 株式市場 | ファイナンス | 金融ニュース",
@@ -1894,6 +2422,14 @@
     "instrument": "BTC",
     "published": "2026-12-07T03:30:27+09:00",
     "first_seen": "2026-12-07T07:08:54.479130+09:00"
+  },
+  {
+    "title": "市場の不安がピークに ビットコイン（BTC）の恐怖指数BVIVが今週、過去最高を記録",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2h4ckZaa2k5bXJKalIyZUl3YmhoMmduWjluT1FYVGtfWVYyeGdVTmRtMzBkTXhKYXVpVnpvQWdUeGl2UTRVMFdrM09kV1k3QU5fcFZKaXdfMVNnQUdYVDI3YVRLd2dKWmlkUFY2V3k1T25VU1lUYVdsZ2NQbWcwNWFsV09NaUFGcG5vQ2FCR1hJRGZHaGFHSWVrOXFvbk5WRGpLQWh4TjlZRmJ2ekhBVk5XVUo5RURLaG5LUzFsZVB1RlBRX3c?oc=5",
+    "source": "CoinDesk",
+    "instrument": "BTC",
+    "published": "2026-12-07T03:06:47+09:00",
+    "first_seen": "2026-12-09T11:59:54.199889+09:00"
   },
   {
     "title": "量子耐性の議論拡大 ビットコイン価格3年ぶり安値",
